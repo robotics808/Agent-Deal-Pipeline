@@ -2,7 +2,7 @@
 
 A phone-first web app for a real estate agent with about 30 active deals spread across spreadsheets and sticky notes. It answers one question within 30 seconds of opening: **which deals need my attention today, and what should I do next?**
 
-**Live app:** _add your URL here after deploying_
+**Live app:** https://agent-deal-pipeline.hillolsaha15.workers.dev/
 
 No login. Each browser gets its own private workspace on the first visit. To look around quickly, open the app and tap **View with sample deals**.
 
