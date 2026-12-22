@@ -64,3 +64,29 @@ Made the button open and close the menu.
 > A deployed URL that works when we click it. No login wall unless you give us a demo account. One core user flow that works end to end. Real persistence. Data survives a page refresh and a redeploy. Hardcoded screens do not count. A usable mobile layout. Tests for your core logic. The math, the workflow rules, or the data rules, depending on your track. A public or shared repo with a README a stranger can follow. Your AI interaction history and a one-page AI log. A one-page decision log. can you give me this
 
 Built this repository: a server and database, private workspaces with no login, the rules in one tested module, end-to-end tests, and these documents.
+
+### 12
+> i did the cloudfare thing now what
+
+Explained that the code had to be on GitHub before Cloudflare could deploy it.
+
+### 13
+The owner pasted a failed Cloudflare build log. It ended with:
+> [ERROR] Could not detect a directory containing static files (e.g. html, css and js) for the project
+
+Found that the files were not at the top level of the repository.
+
+### 14
+> ok i did it
+
+Compared the uploaded files with the originals. They matched, but sat two folders too deep.
+
+### 15
+> i connected
+
+Moved the files to the top level, added the automatic test run, and confirmed that the deploy succeeded.
+
+### 16
+The owner sent the live address: https://agent-deal-pipeline.hillolsaha15.workers.dev/
+
+Tested saving on the live site, added the address to the README, and confirmed that a saved record survived the redeploy.

@@ -29,6 +29,7 @@
 
 - 31 automated tests on the rules and the API
 - A 10-step end-to-end test on a phone-sized screen, including a server restart
+- A record saved on the live site was still there after a redeploy
 - Screenshots reviewed by Claude after each design change, and by the owner in the app
 
 ## What was not checked
